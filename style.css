@@ -2,7 +2,7 @@
 VOICE: varm, trygg och lokal – som en lapp på anslagstavlan hos ett omtyckt dagis.
 IDEA: hundens halsbricka och en solig Roslagsäng; rundade former, tydliga "brickor".
 PICTURE: tecknad äng vid vattnet med tallar, röd sjöbod och två lekande hundar.
-COLOUR and TYPE: solgul yta, mörkbrun text, korallröd accent, himmelsblå stöd. Fredoka + Nunito Sans.
+COLOUR and TYPE: neutral sandbeige yta (gul version sparad i grenen gul-version), mörkbrun text, korallröd accent, himmelsblå stöd. Fredoka + Nunito Sans.
 LAYOUT: mobil först; hero i två kolumner från 900px, kort i auto-fit-rutnät, bokning i två kolumner.
 */
 
@@ -10,11 +10,11 @@ LAYOUT: mobil först; hero i två kolumner från 900px, kort i auto-fit-rutnät,
 :root{
   color-scheme:light dark;
   --bg:light-dark(#ffffff,#15110d);
-  --bg2:light-dark(#fff7e3,#1f1912);
-  --sun:light-dark(#ffcf4a,#3b2d10);
+  --bg2:light-dark(#f6f3ee,#1c1915);
+  --sun:light-dark(#ebe5db,#26211c);
   --ink:light-dark(#2a1d14,#f6efe4);
   --soft:light-dark(#5c4a3c,#cbbba8);
-  --line:light-dark(#ead9b8,#3a2f24);
+  --line:light-dark(#e2dbd0,#37312a);
   --accent:light-dark(#b8361f,#ff8a6b);
   --accent-ink:light-dark(#ffffff,#1a0d08);
   --sky:light-dark(#dcedf6,#1c2a33);
@@ -151,7 +151,7 @@ nav a:hover{background:var(--bg2)}
 
 /* ---------- Trygghet ---------- */
 .safe{list-style:none;padding:0;margin:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
-.safe li{border-top:4px solid var(--sun);padding-top:16px}
+.safe li{border-top:4px solid var(--accent);padding-top:16px}
 .safe p{color:var(--soft)}
 
 /* ---------- Formulär ---------- */
