@@ -2,9 +2,16 @@
 VOICE: varm, trygg och lokal – som en lapp på anslagstavlan hos ett omtyckt dagis.
 IDEA: hundens halsbricka och en solig Roslagsäng; rundade former, tydliga "brickor".
 PICTURE: tecknad äng vid vattnet med tallar, röd sjöbod och två lekande hundar.
-COLOUR and TYPE: neutral sandbeige yta (gul version sparad i grenen gul-version), mörkbrun text, korallröd accent, himmelsblå stöd. Fredoka + Nunito Sans.
+COLOUR and TYPE: neutral sandbeige yta (gul version sparad i grenen gul-version), mörkbrun text, korallröd accent, himmelsblå stöd. Fredoka + Nunito Sans, självhostade i fonts/ (latin + latin-ext för åäö).
 LAYOUT: mobil först; hero i två kolumner från 900px, kort i auto-fit-rutnät, bokning i två kolumner.
 */
+
+/* ---------- Typsnitt (självhostade, inga anrop till Google) ---------- */
+/* Båda är variabla typsnitt: en fil täcker alla vikter. latin-ext behövs för t.ex. polska/tjeckiska namn; åäö finns i latin. */
+@font-face{font-family:"Fredoka";font-style:normal;font-weight:500 600;font-display:swap;src:url(fonts/fredoka-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Fredoka";font-style:normal;font-weight:500 600;font-display:swap;src:url(fonts/fredoka-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/nunito-sans-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/nunito-sans-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
 /* ---------- Grund (designsystem med variabler) ---------- */
 :root{
@@ -15,6 +22,7 @@ LAYOUT: mobil först; hero i två kolumner från 900px, kort i auto-fit-rutnät,
   --ink:light-dark(#2a1d14,#f6efe4);
   --soft:light-dark(#5c4a3c,#cbbba8);
   --line:light-dark(#e2dbd0,#37312a);
+  --edge:light-dark(#8c7b69,#857766); /* fältkanter: minst 3:1 mot bakgrunden (WCAG 1.4.11) */
   --accent:light-dark(#b8361f,#ff8a6b);
   --accent-ink:light-dark(#ffffff,#1a0d08);
   --sky:light-dark(#dcedf6,#1c2a33);
@@ -56,21 +64,27 @@ img{max-width:100%;height:auto;display:block}
 /* ---------- Hoppa-länk och demo-rad ---------- */
 .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px}
 .skip:focus{top:12px}
-.demo-bar{margin:0;padding:8px 16px;text-align:center;font-size:14px;background:var(--ink);color:var(--bg)}
+.demo-bar{margin:0;padding:8px 16px;text-align:center;font-size:14px;line-height:1.45;background:var(--ink);color:var(--bg)}
+.demo-bar a{color:inherit;font-weight:700;white-space:nowrap}
+.demo-bar a:focus-visible{outline-color:var(--bg)}
 
 /* ---------- Header ---------- */
 .top{position:sticky;top:0;z-index:50;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top-in{max-width:1240px;margin:auto;padding:10px max(5vw,16px);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:600 24px/1 var(--head);margin-right:auto}
 .logo small{display:block;font:400 13px/1.3 var(--body);color:var(--soft)}
+.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;color:var(--ink);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.lang:hover{background:var(--bg2)}
 .menu-btn{display:none;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:none;color:var(--ink);font:600 16px var(--head);cursor:pointer}
 nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px}
 nav a{display:block;padding:10px 12px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:16px}
 nav a:hover{background:var(--bg2)}
 @media (max-width:900px){
   .menu-btn{display:block}
+  .top-in{gap:8px}
+  .lang{padding:0 8px}
   .top-cta{display:none}
-  nav{flex-basis:100%;display:none}
+  nav{flex-basis:100%;display:none;order:10}
   nav.open{display:block}
   nav ul{flex-direction:column;padding-bottom:8px}
 }
@@ -87,11 +101,15 @@ nav a:hover{background:var(--bg2)}
 .facts{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
 .facts li{background:var(--card);border-radius:14px;padding:10px 14px;font-size:15px}
 .facts strong{font-family:var(--head);font-size:18px;display:block}
+.proof{display:flex;align-items:center;gap:10px;margin:18px 0 0;font-size:15px;color:var(--soft);max-width:52ch}
+.proof svg{flex:none;width:28px;height:28px;fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .hero-pic img{width:100%;border-radius:28px;box-shadow:0 18px 40px -20px rgb(0 0 0 / .45)}
 
 /* ---------- Steg ---------- */
 .step-list{list-style:none;padding:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-.step-list li{background:var(--bg2);border-radius:var(--r);padding:24px}
+.step-list{counter-reset:step}
+.step-list li{background:var(--bg2);border-radius:var(--r);padding:24px;border:2px solid var(--line);counter-increment:step;position:relative}
+.step-list li::after{content:counter(step);position:absolute;top:20px;right:22px;font:600 40px/1 var(--head);color:color-mix(in oklab,var(--accent) 22%,var(--bg2))}
 .step-list svg{width:52px;height:52px;fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
 
 /* ---------- Sektionshuvud och kort ---------- */
@@ -106,6 +124,7 @@ nav a:hover{background:var(--bg2)}
 .price small{font:400 15px var(--body);color:var(--soft)}
 .card ul{padding-left:20px;margin:12px 0 20px;flex:1}
 .card .btn{margin-top:auto}
+.cards+.note,.treat+.note{margin-top:16px}
 
 /* ---------- Behandlingstabell ---------- */
 .treat{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--r);overflow:hidden}
@@ -120,6 +139,8 @@ nav a:hover{background:var(--bg2)}
   .stack tr{display:grid;padding:12px 16px;border-bottom:1px solid var(--line)}
   .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}
   .stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:700}
+  .stack td:first-child{padding-inline-start:0;font-size:18px;font-family:var(--head)}
+  .stack td:first-child::before{content:none}
   .stack td:last-child{padding-inline-start:0;margin-top:8px}
   .stack td:last-child::before{content:none}
 }
@@ -150,14 +171,15 @@ nav a:hover{background:var(--bg2)}
 .lb-ctrl{display:flex;justify-content:space-between;align-items:center;gap:10px}
 
 /* ---------- Trygghet ---------- */
-.safe{list-style:none;padding:0;margin:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.safe{list-style:none;padding:0;margin:0;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
 .safe li{border-top:4px solid var(--accent);padding-top:16px}
+.safe .ex{display:inline-block;margin-top:2px;font-size:14px;font-weight:700;color:var(--ink);background:var(--sun);padding:4px 10px;border-radius:8px}
 .safe p{color:var(--soft)}
 
 /* ---------- Formulär ---------- */
-.book{background:var(--bg2)}
+.book{background:var(--sun)}
 .book-grid,.contact-grid{display:grid;gap:clamp(24px,4vw,56px)}
-@media(min-width:900px){.book-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(min-width:900px){.book-intro{position:sticky;top:110px;align-self:start}.book-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .ticks{list-style:none;padding:0}
 .ticks li{padding-left:30px;position:relative;margin-bottom:8px}
 .ticks li::before{content:"";position:absolute;left:4px;top:7px;width:12px;height:7px;border-left:3px solid var(--ok);border-bottom:3px solid var(--ok);transform:rotate(-45deg)}
@@ -167,7 +189,7 @@ nav a:hover{background:var(--bg2)}
 .two{display:grid;gap:0 16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
 label,legend{display:block;font-weight:700;margin-bottom:6px}
 .opt{font-weight:400;color:var(--soft)}
-input,select,textarea{width:100%;font:16px var(--body);color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+input,select,textarea{width:100%;font:16px var(--body);color:var(--ink);background:var(--bg);border:2px solid var(--edge);border-radius:12px;padding:12px 14px;min-height:48px}
 input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px color-mix(in oklab,var(--accent) 30%,transparent)}
 [aria-invalid=true]{border-color:var(--err)}
 .hint{font-size:14px;color:var(--soft);margin:6px 0 0}
@@ -180,18 +202,19 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;
 .slots{display:flex;flex-wrap:wrap;gap:8px}
 .slots label{margin:0}
 .slots input{position:absolute;opacity:0;width:1px;height:1px}
-.slots span{display:inline-block;min-width:76px;text-align:center;padding:10px 12px;border-radius:12px;border:2px solid var(--line);font-weight:700;cursor:pointer}
+.slots span{display:inline-block;min-width:76px;min-height:44px;text-align:center;padding:10px 12px;border-radius:12px;border:2px solid var(--edge);font-weight:700;cursor:pointer}
 .slots input:checked+span{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .slots input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
 .slots input:disabled+span{opacity:.45;text-decoration:line-through;cursor:not-allowed}
 .summary{font-weight:700}
 .summary:empty{display:none}
 .done{margin-top:16px;padding:16px;border-radius:14px;background:color-mix(in oklab,var(--ok) 14%,var(--card));border:2px solid var(--ok)}
-.hp{position:absolute;left:-9999px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.privacy{font-size:14px;color:var(--soft);margin:12px 0 0;text-align:center}
 .my{margin-top:28px}
 .my ul{list-style:none;padding:0}
 .my li{background:var(--card);border-radius:14px;padding:12px 14px;margin-bottom:10px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
-.my button{min-height:40px;border-radius:999px;border:2px solid var(--ink);background:none;color:var(--ink);padding:0 14px;font-weight:700;cursor:pointer}
+.my button{min-height:44px;border-radius:999px;border:2px solid var(--ink);background:none;color:var(--ink);padding:0 14px;font-weight:700;cursor:pointer}
 
 /* ---------- FAQ ---------- */
 .faq{display:grid;gap:12px;max-width:820px;margin-inline:0}
@@ -200,13 +223,14 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;
 .faq p{color:var(--soft)}
 
 /* ---------- Kontakt ---------- */
-.info dl{display:grid;grid-template-columns:7em 1fr;gap:10px 16px;margin:0 0 24px}
+.info dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 16px;margin:0 0 24px}
 .info dt{font-weight:700}
 .info dd{margin:0}
 .map{border-radius:var(--r);margin-bottom:10px}
 
 /* ---------- Footer och mobilrad ---------- */
 .foot{background:var(--ink);color:var(--bg);padding:40px max(5vw,16px) 100px}
+.foot a{color:inherit}
 .foot-in{max-width:1240px;margin:auto;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));font-size:15px}
 .mob-bar{position:fixed;inset:auto 0 0 0;z-index:60;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
 .mob-bar .btn{flex:1}

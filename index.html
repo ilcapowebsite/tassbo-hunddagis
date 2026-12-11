@@ -1,31 +1,42 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tassbo Hunddagis</title>
-  <meta name="description" content="Hunddagis i Norrtälje med små grupper, långa skogspromenader och bad, klippning och kloklipp. Boka en gratis provdag online.">
-  <link rel="canonical" href="https://www.tassbo-norrtalje.se/">
-  <meta property="og:title" content="Tassbo Hunddagis i Norrtälje">
-  <meta property="og:description" content="Små grupper, skogspromenader och hundvård. Boka gratis provdag.">
+  <title>Dog daycare in Norrtälje | Tassbo</title>
+  <meta name="description" content="Dog daycare in Norrtälje with small groups, long forest walks and a photo of your dog every day. Grooming too. Book a free trial day online.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://ilcapowebsite.github.io/tassbo-hunddagis/">
+  <link rel="alternate" hreflang="en" href="https://ilcapowebsite.github.io/tassbo-hunddagis/">
+  <link rel="alternate" hreflang="sv" href="https://ilcapowebsite.github.io/tassbo-hunddagis/sv/">
+  <link rel="alternate" hreflang="x-default" href="https://ilcapowebsite.github.io/tassbo-hunddagis/">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="sv_SE">
+  <meta property="og:site_name" content="Tassbo Hunddagis">
+  <meta property="og:title" content="Dog daycare in Norrtälje | Tassbo">
+  <meta property="og:description" content="Small groups, forest walks and a daily photo. Book a free trial day.">
+  <meta property="og:url" content="https://ilcapowebsite.github.io/tassbo-hunddagis/">
+  <meta property="og:image" content="https://ilcapowebsite.github.io/tassbo-hunddagis/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="sv_SE">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
-  <link rel="preload" href="images/hero.svg" as="image" type="image/svg+xml">
+  <meta name="theme-color" content="#ebe5db" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#26211c" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Tassbo Hunddagis",
-    "description": "Hunddagis och hundvård i Norrtälje",
-    "url": "https://www.tassbo-norrtalje.se/",
+    "description": "Dog daycare and grooming in Norrtälje, Sweden. Small groups, forest walks and a daily photo.",
+    "url": "https://ilcapowebsite.github.io/tassbo-hunddagis/",
+    "image": "https://ilcapowebsite.github.io/tassbo-hunddagis/images/og.jpg",
     "telephone": "+46701740605",
     "email": "hej@tassbo-norrtalje.se",
-    "priceRange": "$$",
+    "priceRange": "SEK 120–4,200",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Exempelvägen 4",
@@ -33,6 +44,7 @@
       "addressLocality": "Norrtälje",
       "addressCountry": "SE"
     },
+    "areaServed": { "@type": "City", "name": "Norrtälje" },
     "openingHoursSpecification": [{
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
@@ -43,28 +55,29 @@
   </script>
 </head>
 <body>
-<a class="skip" href="#main">Hoppa till innehållet</a>
 
-<p class="demo-bar">Demosajt: Tassbo är ett påhittat företag. Priser, namn och kontaktuppgifter är exempel.</p>
+<a class="skip" href="#main">Skip to content</a>
+<p class="demo-bar">Demo site: Tassbo Hunddagis is a fictional company. Prices, names and contact details are examples. <a href="https://ilcapowebsite.github.io/">Built by Ilcapo Webb</a></p>
 
 <header class="top" id="top">
   <div class="top-in">
-    <a class="logo" href="#top" aria-label="Tassbo Hunddagis, till början">
+    <a class="logo" href="#top" aria-label="Tassbo Hunddagis, back to top">
       <img src="images/favicon.svg" alt="" width="40" height="40">
-      <span>Tassbo<small>Hunddagis · Norrtälje</small></span>
+      <span>Tassbo<small>Dog daycare · Norrtälje</small></span>
     </a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Meny</button>
-    <nav id="nav" aria-label="Huvudmeny">
+    <nav id="nav" aria-label="Main menu">
       <ul>
-        <li><a href="#dagis">Hunddagis</a></li>
-        <li><a href="#behandlingar">Behandlingar</a></li>
-        <li><a href="#dagen">En dag hos oss</a></li>
-        <li><a href="#galleri">Bilder</a></li>
-        <li><a href="#fragor">Frågor</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="#dagen">Our day</a></li>
+        <li><a href="#trygghet">Safety</a></li>
+        <li><a href="#dagis">Prices</a></li>
+        <li><a href="#behandlingar">Grooming</a></li>
+        <li><a href="#fragor">FAQ</a></li>
+        <li><a href="#kontakt">Contact</a></li>
       </ul>
     </nav>
-    <a class="btn btn-main top-cta" href="#boka">Boka</a>
+    <a class="lang" href="sv/" hreflang="sv" lang="sv">Svenska</a>
+    <a class="btn btn-main top-cta" href="#boka" data-pick="provdag">Book a trial day</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   </div>
 </header>
 
@@ -73,221 +86,228 @@
 <!-- HERO -->
 <section class="hero band" aria-labelledby="hero-title">
   <div class="hero-text">
-    <p class="status" id="openStatus" aria-live="polite">Öppet vardagar 06.30–18.00</p>
-    <h1 id="hero-title">Ett tryggt hunddagis i Norrtälje, med skogen som lekplats</h1>
-    <p class="lead">Din hund leker i små grupper, går långa promenader i Roslagsskogen och vilar i lugn och ro. Du jobbar med gott samvete och får en bild varje dag.</p>
+    <p class="status" id="openStatus" aria-live="polite">Open weekdays 06:30–18:00</p>
+    <h1 id="hero-title">A safe dog daycare in Norrtälje, with the forest as playground</h1>
+    <p class="lead">Your dog plays in small groups, goes on long walks in the Roslagen forest and gets proper rest. You work with peace of mind, and get a photo every afternoon.</p>
     <div class="cta-row">
-      <a class="btn btn-main" href="#boka" data-pick="provdag">Boka gratis provdag</a>
-      <a class="btn btn-ghost" href="tel:+46701740605">Ring 070-174 06 05</a>
+      <a class="btn btn-main" href="#boka" data-pick="provdag">Book a free trial day</a>
+      <a class="btn btn-ghost" href="tel:+46701740605">Call 070-174 06 05</a>
     </div>
-    <ul class="facts" aria-label="Kort om oss">
-      <li><strong>Max 8</strong> hundar per grupp</li>
-      <li><strong>2 promenader</strong> om dagen</li>
-      <li><strong>Daglig bild</strong> i sms</li>
+    <ul class="facts" aria-label="Tassbo in short">
+      <li><strong>Max 8</strong> dogs per group</li>
+      <li><strong>1 carer</strong> per 4 dogs on walks</li>
+      <li><strong>Daily photo</strong> by text</li>
     </ul>
+    <p class="proof"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7z"/><path d="M11 16l4 4 7-8"/></svg>
+      <span>Licensed by the County Administrative Board (Länsstyrelsen) and staffed by trained dog carers. <em>Example in this demo.</em></span></p>
   </div>
   <div class="hero-pic">
-    <img src="images/hero.svg" alt="Tecknad bild: två hundar leker med en boll på en äng vid vattnet, med tallar och en röd sjöbod i bakgrunden." width="640" height="520" fetchpriority="high">
+    <img src="images/hero.svg" alt="Illustration: two dogs playing with a ball in a meadow by the water, with pine trees and a red boathouse behind them." width="640" height="520" fetchpriority="high">
   </div>
 </section>
 
-<!-- STEG -->
+<!-- STEPS -->
 <section class="band steps" aria-labelledby="steps-title">
-  <h2 id="steps-title">Så börjar din hund hos oss</h2>
+  <h2 id="steps-title">How your dog starts with us</h2>
   <ol class="step-list">
     <li>
       <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="6"/><path d="M6 20h36M16 6v8M32 6v8"/><circle cx="24" cy="31" r="4"/></svg>
-      <h3>Boka en gratis provdag</h3>
-      <p>Välj en dag i bokningen nedan. Vi ringer upp inom en arbetsdag och stämmer av hundens behov.</p>
+      <h3>Book a free trial day</h3>
+      <p>Pick a day in the form below. We call you within one working day to talk about your dog's needs.</p>
     </li>
     <li>
       <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="20" r="5"/><circle cx="31" cy="20" r="5"/><path d="M8 40c2-8 16-8 18 0M22 40c2-8 16-8 18 0"/></svg>
-      <h3>Inskolning i lugn takt</h3>
-      <p>Hunden träffar personalen och gruppen under korta dagar. Vi säger ärligt om dagis passar just din hund.</p>
+      <h3>Settle in at a calm pace</h3>
+      <p>Your dog meets the staff and the group over a few short days. We tell you honestly if daycare suits your dog.</p>
     </li>
     <li>
       <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 26l9 9 19-20"/></svg>
-      <h3>Fast plats, glad hund</h3>
-      <p>Välj heltid, deltid eller enstaka dagar. Du får en bild och några rader om dagen varje eftermiddag.</p>
+      <h3>A regular place, a happy dog</h3>
+      <p>Choose full time, part time or single days. Every afternoon you get a photo and a few lines about the day.</p>
     </li>
   </ol>
 </section>
 
-<!-- DAGIS & PRISER -->
-<section class="band" id="dagis" aria-labelledby="dagis-title">
-  <div class="sec-head">
-    <h2 id="dagis-title">Hunddagis och priser</h2>
-    <p>Alla priser gäller per hund och inkluderar promenader, lek, vila och daglig rapport. Syskonrabatt 10 % på hund nummer två.</p>
-  </div>
-  <div class="cards" id="planCards"></div>
-  <p class="note">Exempelpriser för demo. Ersätts med dagisets egna priser.</p>
-</section>
-
-<!-- BEHANDLINGAR -->
-<section class="band alt" id="behandlingar" aria-labelledby="beh-title">
-  <div class="sec-head">
-    <h2 id="beh-title">Behandlingar och hundvård</h2>
-    <p>Boka vård samma dag som hunden är på dagis, så slipper du extra hämtningar. Behandlingarna går även att boka för hundar som inte går på dagis.</p>
-  </div>
-  <table class="treat stack">
-    <thead>
-      <tr><th scope="col">Behandling</th><th scope="col">Det här ingår</th><th scope="col">Tid</th><th scope="col">Pris från</th><th scope="col"><span class="vh">Boka</span></th></tr>
-    </thead>
-    <tbody id="treatRows"></tbody>
-  </table>
-  <p class="note">Exempelpriser. Slutpris beror på pälstyp och storlek; vi säger alltid priset innan vi börjar.</p>
-</section>
-
-<!-- EN DAG -->
+<!-- A DAY -->
 <section class="band day" id="dagen" aria-labelledby="day-title">
   <div class="day-grid">
     <div>
-      <h2 id="day-title">En dag hos oss</h2>
-      <p>Hundar mår bäst av rutiner. Dagen växlar mellan aktivitet och vila, och grupperna delas efter storlek, ålder och energi.</p>
-      <p class="quiet">Valpar och äldre hundar får kortare pass och fler vilostunder.</p>
+      <h2 id="day-title">A day with us</h2>
+      <p>Dogs do best with routines. The day switches between activity and rest, and groups are split by size, age and energy.</p>
+      <p class="quiet">Puppies and older dogs get shorter sessions and more rest.</p>
     </div>
     <ol class="sched">
-      <li><time>06.30</time><span><b>Lämning</b> Lugn hälsning och en kort koll av hur hunden mår.</span></li>
-      <li><time>08.30</time><span><b>Morgonpromenad</b> Cirka 1,5 timme i skogen, i koppel eller i inhägnat område.</span></li>
-      <li><time>10.30</time><span><b>Lek och träning</b> Lek i hagen och enkel vardagslydnad.</span></li>
-      <li><time>12.00</time><span><b>Vila</b> Egen plats i ett lugnt rum. Lunch för de hundar som äter mitt på dagen.</span></li>
-      <li><time>14.00</time><span><b>Eftermiddagspromenad</b> En kortare runda, ofta längs vattnet.</span></li>
-      <li><time>15.30</time><span><b>Dagens bild</b> Du får en bild och några rader i sms.</span></li>
-      <li><time>18.00</time><span><b>Sista hämtning</b> Vi berättar hur dagen har varit.</span></li>
+      <li><time>06:30</time><span><b>Drop-off</b> A calm hello and a quick check of how your dog is doing.</span></li>
+      <li><time>08:30</time><span><b>Morning walk</b> About 1.5 hours in the forest, on lead or in a fenced area.</span></li>
+      <li><time>10:30</time><span><b>Play and training</b> Play in the paddock and simple everyday obedience.</span></li>
+      <li><time>12:00</time><span><b>Rest</b> Their own spot in a quiet room. Lunch for dogs who eat midday.</span></li>
+      <li><time>14:00</time><span><b>Afternoon walk</b> A shorter round, often along the water.</span></li>
+      <li><time>15:30</time><span><b>Photo of the day</b> You get a photo and a few lines by text.</span></li>
+      <li><time>18:00</time><span><b>Last pick-up</b> We tell you how the day went.</span></li>
     </ol>
   </div>
 </section>
 
-<!-- GALLERI -->
+<!-- SAFETY -->
+<section class="band" id="trygghet" aria-labelledby="safe-title">
+  <div class="sec-head">
+    <h2 id="safe-title">Safety and requirements</h2>
+    <p>A few rules keep every dog safe and happy. Not sure your dog fits? Get in touch, we can often find a way.</p>
+  </div>
+  <ul class="safe">
+    <li><h3>Permit</h3><p>In Sweden, a daycare with four or more dogs needs a permit from the County Administrative Board under the Animal Welfare Act.</p><span class="ex">Permit no. 281-0000-2026 (example)</span></li>
+    <li><h3>Trained staff</h3><p>Everyone who works with the dogs has training in dog care and canine first aid. On the real site you meet the team by name and photo.</p></li>
+    <li><h3>Vaccination</h3><p>Your dog must be vaccinated as your vet recommends. Bring the vaccination record to the trial day.</p></li>
+    <li><h3>Age and health</h3><p>Puppies from four months. Dogs must be healthy and free of parasites. Females in season stay at home.</p></li>
+    <li><h3>Insurance</h3><p>Your dog needs valid pet insurance. If anything happens, we call you straight away.</p></li>
+  </ul>
+</section>
+
+<!-- DAYCARE & PRICES -->
+<section class="band alt" id="dagis" aria-labelledby="dagis-title">
+  <div class="sec-head">
+    <h2 id="dagis-title">Daycare and prices</h2>
+    <p>All prices are per dog and include walks, play, rest and a daily report. 10% sibling discount on your second dog.</p>
+  </div>
+  <div class="cards" id="planCards"></div>
+  <p class="note">Example prices in SEK for this demo. Replaced with the daycare's own prices.</p>
+</section>
+
+<!-- GROOMING -->
+<section class="band" id="behandlingar" aria-labelledby="beh-title">
+  <div class="sec-head">
+    <h2 id="beh-title">Grooming and care</h2>
+    <p>Book grooming on a daycare day and save yourself an extra trip. Dogs who don't come to daycare are welcome too.</p>
+  </div>
+  <table class="treat stack">
+    <thead>
+      <tr><th scope="col">Treatment</th><th scope="col">What's included</th><th scope="col">Time</th><th scope="col">From</th><th scope="col"><span class="vh">Book</span></th></tr>
+    </thead>
+    <tbody id="treatRows"></tbody>
+  </table>
+  <p class="note">Example prices. The final price depends on coat and size; we always tell you before we start.</p>
+</section>
+
+<!-- GALLERY -->
 <section class="band alt" id="galleri" aria-labelledby="gal-title">
   <div class="sec-head row">
-    <h2 id="gal-title">Bilder från dagis</h2>
+    <h2 id="gal-title">Photos from daycare</h2>
     <div class="gal-nav">
-      <button class="icon-btn" id="galPrev" aria-label="Föregående bild">‹</button>
-      <button class="icon-btn" id="galNext" aria-label="Nästa bild">›</button>
+      <button class="icon-btn" id="galPrev" type="button" aria-label="Previous photo">‹</button>
+      <button class="icon-btn" id="galNext" type="button" aria-label="Next photo">›</button>
     </div>
   </div>
-  <ul class="gallery" id="gallery" tabindex="0" aria-label="Bildgalleri, använd piltangenterna för att bläddra"></ul>
-  <p class="note">Illustrationer i demon. I den riktiga sajten används dagisets egna foton, de bygger mest förtroende.</p>
+  <ul class="gallery" id="gallery" tabindex="0" aria-label="Photo gallery, use the arrow keys to browse"></ul>
+  <p class="note">Illustrations in this demo. The real site uses the daycare's own photos, which build the most trust.</p>
   <dialog class="lightbox" id="lightbox" aria-labelledby="lbCap">
     <figure>
-      <img id="lbImg" src="" alt="">
+      <img id="lbImg" src="data:," alt="" width="640" height="480">
       <figcaption id="lbCap"></figcaption>
     </figure>
     <div class="lb-ctrl">
-      <button class="icon-btn" id="lbPrev" aria-label="Föregående bild">‹</button>
-      <button class="btn btn-ghost" id="lbClose">Stäng</button>
-      <button class="icon-btn" id="lbNext" aria-label="Nästa bild">›</button>
+      <button class="icon-btn" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+      <button class="btn btn-ghost" id="lbClose" type="button">Close</button>
+      <button class="icon-btn" id="lbNext" type="button" aria-label="Next photo">›</button>
     </div>
   </dialog>
 </section>
 
-<!-- TRYGGHET -->
-<section class="band" id="trygghet" aria-labelledby="safe-title">
-  <div class="sec-head">
-    <h2 id="safe-title">Trygghet och krav</h2>
-    <p>För att alla hundar ska må bra gäller några regler. Hör av dig om du är osäker, vi hittar ofta en lösning.</p>
-  </div>
-  <ul class="safe">
-    <li><h3>Tillstånd</h3><p>Hunddagis med fyra eller fler hundar kräver tillstånd från Länsstyrelsen enligt djurskyddslagen. Dagisets tillstånd och diarienummer visas här.</p></li>
-    <li><h3>Vaccination</h3><p>Hunden ska vara vaccinerad enligt veterinärens rekommendation. Ta med vaccinationsintyget till provdagen.</p></li>
-    <li><h3>Ålder och hälsa</h3><p>Valpar från fyra månader. Hunden ska vara frisk och fri från parasiter. Löptikar stannar hemma under löpet.</p></li>
-    <li><h3>Försäkring</h3><p>Hunden ska ha en giltig djurförsäkring. Vi meddelar alltid direkt om något händer.</p></li>
-  </ul>
-</section>
-
-<!-- BOKA -->
+<!-- BOOK -->
 <section class="band book" id="boka" aria-labelledby="book-title">
   <div class="book-grid">
     <div class="book-intro">
-      <h2 id="book-title">Boka provdag, dagisplats eller behandling</h2>
-      <p>Fyll i formuläret, så återkommer vi inom en arbetsdag och bekräftar. Inget konto behövs.</p>
+      <h2 id="book-title">Book a trial day, daycare place or grooming</h2>
+      <p>Fill in the form and we get back to you within one working day to confirm. No account needed.</p>
       <ul class="ticks">
-        <li>Provdagen är gratis och utan bindning</li>
-        <li>Avboka kostnadsfritt senast dagen innan</li>
-        <li>Vi sparar bara det som behövs för bokningen</li>
+        <li>The trial day is free, with no commitment</li>
+        <li>Cancel free of charge up to the day before</li>
+        <li>We only keep what the booking needs</li>
       </ul>
       <div class="my" id="myBookings" hidden>
-        <h3>Dina bokningar på den här enheten</h3>
+        <h3>Your bookings on this device</h3>
         <ul id="myList"></ul>
       </div>
     </div>
 
     <form class="form" id="bookForm" novalidate>
-      <p class="demo-note">Demo: bokningen sparas bara i din webbläsare och skickas inte. I den skarpa sajten kopplas formuläret till dagisets e-post eller bokningssystem.</p>
+      <p class="demo-note">Demo: your booking is only saved in your browser and is not sent anywhere. On the real site the form goes to the daycare's email or booking system.</p>
 
       <div class="field">
-        <label for="service">Vad vill du boka?</label>
+        <label for="service">What would you like to book?</label>
         <select id="service" name="service" required aria-describedby="service-err"></select>
         <p class="err" id="service-err"></p>
       </div>
 
       <div class="field">
-        <label for="date">Datum</label>
+        <label for="date">Date</label>
         <input id="date" name="date" type="date" required aria-describedby="date-hint date-err">
-        <p class="hint" id="date-hint">Vi har öppet måndag till fredag.</p>
+        <p class="hint" id="date-hint">We are open Monday to Friday.</p>
         <p class="err" id="date-err"></p>
       </div>
 
-      <fieldset class="field slots-wrap" id="slotsWrap" hidden>
-        <legend>Välj tid</legend>
+      <fieldset class="field slots-wrap" id="slotsWrap" aria-describedby="slot-err" hidden>
+        <legend>Choose a time</legend>
         <div class="slots" id="slots"></div>
         <p class="err" id="slot-err"></p>
       </fieldset>
 
       <div class="two">
         <div class="field">
-          <label for="owner">Ditt namn</label>
+          <label for="owner">Your name</label>
           <input id="owner" name="owner" autocomplete="name" required aria-describedby="owner-err">
           <p class="err" id="owner-err"></p>
         </div>
         <div class="field">
-          <label for="phone">Telefon</label>
+          <label for="phone">Phone</label>
           <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-err">
           <p class="err" id="phone-err"></p>
         </div>
       </div>
 
       <div class="field">
-        <label for="email">E-post</label>
+        <label for="email">Email</label>
         <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err">
         <p class="err" id="email-err"></p>
       </div>
 
       <div class="two">
         <div class="field">
-          <label for="dog">Hundens namn</label>
-          <input id="dog" name="dog" required aria-describedby="dog-err">
+          <label for="dog">Your dog's name</label>
+          <input id="dog" name="dog" autocomplete="off" required aria-describedby="dog-err">
           <p class="err" id="dog-err"></p>
         </div>
         <div class="field">
-          <label for="size">Storlek</label>
+          <label for="size">Size</label>
           <select id="size" name="size">
-            <option>Liten (under 10 kg)</option>
-            <option selected>Mellan (10–25 kg)</option>
-            <option>Stor (över 25 kg)</option>
+            <option>Small (under 10 kg)</option>
+            <option selected>Medium (10–25 kg)</option>
+            <option>Large (over 25 kg)</option>
           </select>
         </div>
       </div>
 
       <div class="field">
-        <label for="breed">Ras och ålder <span class="opt">(valfritt)</span></label>
-        <input id="breed" name="breed" placeholder="T.ex. Labrador, 3 år">
+        <label for="breed">Breed and age <span class="opt">(optional)</span></label>
+        <input id="breed" name="breed" autocomplete="off" placeholder="E.g. Labrador, 3 years">
       </div>
 
       <div class="field">
-        <label for="msg">Något vi bör veta? <span class="opt">(valfritt)</span></label>
-        <textarea id="msg" name="msg" rows="3" placeholder="Allergier, rädslor, mediciner, hur hunden fungerar med andra hundar"></textarea>
+        <label for="msg">Anything we should know? <span class="opt">(optional)</span></label>
+        <textarea id="msg" name="msg" rows="3" placeholder="Allergies, fears, medication, how your dog gets on with other dogs"></textarea>
       </div>
+
+      <!-- Honeypot against spam: hidden from people -->
+      <div class="hp" aria-hidden="true"><label for="bWebsite">Leave empty</label><input id="bWebsite" name="website" tabindex="-1" autocomplete="off"></div>
 
       <div class="field check">
         <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-err">
-        <label for="consent">Jag godkänner att Tassbo sparar uppgifterna för att hantera bokningen. <a href="#integritet">Läs hur vi hanterar personuppgifter</a>.</label>
+        <label for="consent">I agree that Tassbo may store these details to handle my booking. <a href="#integritet">How we handle personal data</a>.</label>
         <p class="err" id="consent-err"></p>
       </div>
 
       <p class="summary" id="priceSum" aria-live="polite"></p>
-      <button class="btn btn-main wide" type="submit">Skicka bokning</button>
+      <button class="btn btn-main wide" type="submit">Send booking request</button>
+      <p class="privacy">We only use your details to answer you.</p>
       <div class="done" id="bookDone" role="status" tabindex="-1" hidden></div>
     </form>
   </div>
@@ -295,50 +315,51 @@
 
 <!-- FAQ -->
 <section class="band" id="fragor" aria-labelledby="faq-title">
-  <h2 id="faq-title">Vanliga frågor</h2>
+  <h2 id="faq-title">Frequently asked questions</h2>
   <div class="faq">
-    <details><summary>Passar dagis alla hundar?</summary><p>Nej, och det är okej. De flesta sociala hundar trivs, men en del mår bättre av promenadtjänst eller hundvakt. Det ser vi under inskolningen och säger det rakt.</p></details>
-    <details><summary>Hur stora är grupperna?</summary><p>Högst åtta hundar per grupp och en personal per fyra hundar under promenader.</p></details>
-    <details><summary>Vad behöver jag ta med?</summary><p>Koppel och sele, vaccinationsintyg första dagen och eventuellt hundens egen mat. Vatten, bäddar och godis finns hos oss.</p></details>
-    <details><summary>Vad händer om hunden blir sjuk?</summary><p>Vi ringer dig direkt. Vid akuta lägen åker vi till veterinären och håller dig uppdaterad hela vägen.</p></details>
-    <details><summary>Kan jag byta dagar eller säga upp platsen?</summary><p>Du kan byta dagar med en veckas varsel. Uppsägningstiden för fast plats är en månad.</p></details>
-    <details><summary>Har ni parkering vid lämning?</summary><p>Ja, det finns korttidsparkering vid entrén för lämning och hämtning.</p></details>
+    <details><summary>Does daycare suit every dog?</summary><p>No, and that's fine. Most social dogs love it, but some are happier with a dog walker or a sitter. We see that during settling-in and tell you straight.</p></details>
+    <details><summary>How big are the groups?</summary><p>At most eight dogs per group, and one carer per four dogs on walks.</p></details>
+    <details><summary>What should I bring?</summary><p>Lead and harness, the vaccination record on the first day and, if you like, your dog's own food. Water, beds and treats are on us.</p></details>
+    <details><summary>What if my dog gets ill?</summary><p>We call you straight away. In an emergency we go to the vet and keep you updated all the way.</p></details>
+    <details><summary>Can I change days or end the place?</summary><p>You can change days with one week's notice. The notice period for a regular place is one month.</p></details>
+    <details><summary>Is there parking at drop-off?</summary><p>Yes, there is short-term parking by the entrance for drop-off and pick-up.</p></details>
   </div>
 </section>
 
-<!-- KONTAKT -->
-<section class="band contact" id="kontakt" aria-labelledby="contact-title">
-  <h2 id="contact-title">Kontakta oss</h2>
+<!-- CONTACT -->
+<section class="band contact alt" id="kontakt" aria-labelledby="contact-title">
+  <h2 id="contact-title">Contact us</h2>
   <div class="contact-grid">
     <div class="info">
       <dl>
-        <dt>Telefon</dt><dd><a href="tel:+46701740605">070-174 06 05</a></dd>
-        <dt>E-post</dt><dd><a href="mailto:hej@tassbo-norrtalje.se">hej@tassbo-norrtalje.se</a></dd>
-        <dt>Adress</dt><dd>Exempelvägen 4<br>761 30 Norrtälje</dd>
-        <dt>Öppettider</dt><dd>Måndag–fredag 06.30–18.00<br>Helger och röda dagar stängt</dd>
+        <dt>Phone</dt><dd><a href="tel:+46701740605">070-174 06 05</a></dd>
+        <dt>Email</dt><dd><a href="mailto:hej@tassbo-norrtalje.se">hej@tassbo-norrtalje.se</a></dd>
+        <dt>Address</dt><dd>Exempelvägen 4<br>761 30 Norrtälje, Sweden</dd>
+        <dt>Opening hours</dt><dd>Monday–Friday 06:30–18:00<br>Closed weekends and public holidays</dd>
       </dl>
-      <img class="map" src="images/karta.svg" alt="Skiss: dagiset ligger nära skogen, cirka fem minuter med bil från Norrtälje centrum." width="480" height="300" loading="lazy">
-      <p class="quiet">Telefonnumret ligger i PTS nummerserie för exempel och går inte till någon.</p>
+      <img class="map" src="images/karta.svg" alt="Sketch map: the daycare is next to the forest, about five minutes by car from Norrtälje town centre." width="480" height="300" loading="lazy">
+      <p class="quiet">The phone number is from the Swedish regulator's (PTS) range of example numbers and doesn't connect anywhere.</p>
     </div>
     <form class="form" id="contactForm" novalidate>
       <div class="field">
-        <label for="cName">Namn</label>
-        <input id="cName" autocomplete="name" required aria-describedby="cName-err">
+        <label for="cName">Name</label>
+        <input id="cName" name="name" autocomplete="name" required aria-describedby="cName-err">
         <p class="err" id="cName-err"></p>
       </div>
       <div class="field">
-        <label for="cMail">E-post eller telefon</label>
-        <input id="cMail" autocomplete="email" required aria-describedby="cMail-err">
+        <label for="cMail">Email or phone</label>
+        <input id="cMail" name="reply" autocomplete="email" required aria-describedby="cMail-err">
         <p class="err" id="cMail-err"></p>
       </div>
       <div class="field">
-        <label for="cMsg">Meddelande</label>
-        <textarea id="cMsg" rows="5" required aria-describedby="cMsg-err"></textarea>
+        <label for="cMsg">Message</label>
+        <textarea id="cMsg" name="message" rows="5" required aria-describedby="cMsg-err"></textarea>
         <p class="err" id="cMsg-err"></p>
       </div>
-      <!-- Honeypot mot spam: dolt för människor -->
-      <div class="hp" aria-hidden="true"><label for="website">Lämna tomt</label><input id="website" tabindex="-1" autocomplete="off"></div>
-      <button class="btn btn-main wide" type="submit">Skicka meddelande</button>
+      <!-- Honeypot against spam: hidden from people -->
+      <div class="hp" aria-hidden="true"><label for="website">Leave empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+      <button class="btn btn-main wide" type="submit">Send message</button>
+      <p class="privacy">We only use your details to answer you.</p>
       <div class="done" id="contactDone" role="status" tabindex="-1" hidden></div>
     </form>
   </div>
@@ -348,17 +369,16 @@
 
 <footer class="foot">
   <div class="foot-in">
-    <p><b>Tassbo Hunddagis</b><br>Exempelvägen 4, 761 30 Norrtälje</p>
-    <p id="integritet">Vi sparar bara de uppgifter du skickar i formulären och använder dem enbart för att svara och hantera bokningar. Sajten använder inga spårningscookies.</p>
-    <p>© <span id="year"></span> Tassbo Hunddagis · Demosajt</p>
+    <p><b>Tassbo Hunddagis</b><br>Exempelvägen 4, 761 30 Norrtälje, Sweden<br><a href="sv/" hreflang="sv" lang="sv">På svenska</a></p>
+    <p id="integritet">We only store the details you send in the forms and use them only to reply and handle bookings. The site uses no tracking cookies.</p>
+    <p>© <span id="year"></span> Tassbo Hunddagis · Demo site by <a href="https://ilcapowebsite.github.io/">Ilcapo Webb</a></p>
   </div>
 </footer>
 
-<div class="mob-bar" aria-label="Snabbval">
-  <a class="btn btn-ghost" href="tel:+46701740605">Ring</a>
-  <a class="btn btn-main" href="#boka">Boka provdag</a>
+<div class="mob-bar" role="group" aria-label="Quick actions">
+  <a class="btn btn-ghost" href="tel:+46701740605">Call</a>
+  <a class="btn btn-main" href="#boka" data-pick="provdag">Book a trial day</a>
 </div>
 
-<script src="script.js" defer></script>
 </body>
 </html>
