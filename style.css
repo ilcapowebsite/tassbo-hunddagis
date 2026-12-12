@@ -236,3 +236,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;
 .mob-bar .btn{flex:1}
 @media(max-width:700px){.mob-bar{display:flex}}
 @media(min-width:701px){.foot{padding-bottom:40px}}
+
+/* Skydd mot 1 px sidoscroll på mycket små telefoner */
+html{overflow-x:clip}
